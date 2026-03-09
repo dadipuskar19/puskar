@@ -1,0 +1,12 @@
+﻿src/App.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/About.tsx(67,22): error TS2304: Cannot find name 'Shield'.
+src/components/Contact.tsx(3,23): error TS6133: 'MapPin' is declared but its value is never read.
+src/components/Footer.tsx(2,28): error TS6133: 'Mail' is declared but its value is never read.
+src/components/Leadership.tsx(3,17): error TS6133: 'Calendar' is declared but its value is never read.
+src/components/Navbar.tsx(2,19): error TS6133: 'Code2' is declared but its value is never read.
+src/components/Navbar.tsx(2,26): error TS6133: 'ShieldAlert' is declared but its value is never read.
+src/components/Navbar.tsx(2,39): error TS6133: 'BarChart3' is declared but its value is never read.
+src/components/Navbar.tsx(2,50): error TS6133: 'GraduationCap' is declared but its value is never read.
+src/components/Navbar.tsx(2,65): error TS6133: 'Award' is declared but its value is never read.
+src/components/Navbar.tsx(2,72): error TS6133: 'Users' is declared but its value is never read.
+src/components/Navbar.tsx(2,79): error TS6133: 'Send' is declared but its value is never read.
